@@ -14,7 +14,7 @@ function App() {
           <img src={heroImg} alt="Vite + React" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Get ended</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
